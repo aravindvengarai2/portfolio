@@ -16,7 +16,7 @@ Welcome! I'm an accomplished Georgia Tech computer science master’s graduate w
 ## Work Experience
 
 ### Amazon - Software Engineering
-Atlanta, GA (Jan 2025 - Present)
+Seattle, WA (Jan 2025 - Present)
  - Built Python scripts to halt certificate issuance in emergent situations, with built-in verification and controlled testing, reducing response time from 30 to 5 minutes, and minimizing human error during incidents.
  - Designed the merchant communication and multi-marketplace enrollment system for a $3.2M pricing program across four European countries, working across five cross-functional teams to deliver the launch. Established reusable launch patterns and an agentic framework that reduced subsequent program launches from over six weeks to under one week, with the approach already adopted for two additional launches within a month.
  - Architected a machine learning infrastructure pipeline used by 10+ sales and marketing teams across Amazon Supply Chain Services to host and execute ML models, improving customer targeting and increasing Multi-Channel Fulfillment (MCF) unit sales by 10%.
