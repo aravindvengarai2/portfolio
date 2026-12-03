@@ -15,9 +15,10 @@ Welcome! I'm an accomplished Georgia Tech computer science master’s graduate w
 
 ## Work Experience
 
-### Amazon Web Services - Software Engineering
-Atlanta, GA (Jan 2025 - Jan 2026)
+### Amazon - Software Engineering
+Atlanta, GA (Jan 2025 - Present)
  - Built Python scripts to halt certificate issuance in emergent situations, with built-in verification and controlled testing, reducing response time from 30 to 5 minutes, and minimizing human error during incidents.
+ - Designed the merchant communication and multi-marketplace enrollment system for a $3.2M pricing program across four European countries, working across five cross-functional teams to deliver the launch. Established reusable launch patterns and an agentic framework that reduced subsequent program launches from over six weeks to under one week, with the approach already adopted for two additional launches within a month.
  - Integrated certificate issuance with a new Certificate Transparency Log Manager service in Java, enabling 10M+ browser compliant TLS certificates issued weekly while preserving backward compatibility with existing workflows.
  - Added 12 type-aware certificate validation checks to AWS’s in-house linter, ensuring CA/Browser Forum compliance and creating a reusable framework for future certificate types and potential open-source use.
  - Enabled region build for my org’s product in a new partition by programmatically creating 50+ service accounts for 15+ services and standardizing region-build compliance fixes, unblocking multi-region expansion.
