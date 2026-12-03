@@ -198,7 +198,7 @@ Georgia Institute of Technology (Dec 2020 – May 2021)
 - Gained experience in algorithm design and optimization for NP-hard problems
 
 **Resources:**
-- [**Paper**](https://drive.google.com/file/d/11Hp4_ue1MzMnjoaARkMggKBd8X4Of8IX/view){:target="_blank"} | [**GitHub**](https://github.com/AravindVengarai/CSE6140Project){:target="_blank"}
+[**GitHub**](https://github.com/AravindVengarai/CSE6140Project){:target="_blank"}
 
 ---
 
